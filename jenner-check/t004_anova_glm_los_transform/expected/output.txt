@@ -1,0 +1,114 @@
+
+         The ANOVA Procedure         
+       Class Level Information       
+
+Class             Levels  Values     
+--------------  --------  -----------
+Admission Type         2  ED Elective
+
+Number of Observations Read        12
+Number of Observations Used        12
+
+Dependent Variable: logLOSHours
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+Admission Type           1          2.6551          2.6551      61.91     0.0000
+Error                   10          0.4289          0.0429          .          .
+Corrected Total         11          3.0839                          .          .
+
+R-Square: 0.8609  Root MSE: 0.2071  Mean: 3.4576
+
+
+          The GLM Procedure          
+       Class Level Information       
+
+Class             Levels  Values     
+--------------  --------  -----------
+Admission Type         2  ED Elective
+
+Number of Observations Read        12
+Number of Observations Used        12
+
+                            The GLM Procedure                             
+                     Dependent Variable: logloshours                      
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         2.65505      2.65505     61.91    <.0001
+Error                  10         0.42889      0.04289                    
+Corrected Total        11         3.08394                                 
+
+R-Square  Coeff Var  Root MSE  logLOSHours Mean
+--------  ---------  --------  ----------------
+0.860929    5.98958  0.207096          3.457598
+
+Source                DF  Type I SS  Mean Square   F Value    Pr > F
+--------------  --------  ---------  -----------  --------  --------
+Admission Type         1    2.65505      2.65505     61.91    <.0001
+
+Source                DF  Type III SS  Mean Square   F Value    Pr > F
+--------------  --------  -----------  -----------  --------  --------
+Admission Type         1      2.65505      2.65505     61.91    <.0001
+
+   Means for Effect: Admission Type   
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+ED         3.92798   0.25118         6
+Elective   2.98722   0.15061         6
+
+Levene's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   2.0283    0.1848
+
+
+         The ANOVA Procedure         
+       Class Level Information       
+
+Class             Levels  Values     
+--------------  --------  -----------
+Admission Type         2  ED Elective
+
+Number of Observations Read        12
+Number of Observations Used        12
+
+Dependent Variable: logLOSHours
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+Admission Type           1          2.6551          2.6551      61.91     0.0000
+Error                   10          0.4289          0.0429          .          .
+Corrected Total         11          3.0839                          .          .
+
+R-Square: 0.8609  Root MSE: 0.2071  Mean: 3.4576
+
+
+Tukey's Studentized Range (HSD) Test for logLOSHours
+
+Alpha                            0.05
+Error Degrees of Freedom         10
+Error Mean Square                0.042889
+
+Level of          -----------Admission Type----------
+Admission Type        N         Mean      Std Dev
+
+ED                    6       3.9280       0.2512
+Elective              6       2.9872       0.1506
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+ED - Elective              0.9408       0.1196          ***
+
+Means with the same letter are not significantly different.
+
+   Lines Group Admission Type           Mean
+----------------------------------------------
+             A ED                     3.9280
+             B Elective               2.9872
+
+

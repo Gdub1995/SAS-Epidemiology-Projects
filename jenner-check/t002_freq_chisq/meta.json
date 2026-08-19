@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_chisq",
+  "source_file": "Practicum Project.sas",
+  "source_blob_sha": "94f303fd1ca4b7059ed246196c10661f952ca744",
+  "source_commit": "9404556fadaa598b2d42e39d1ca73520cee17f08",
+  "notes": "Adapts the recode step (lines 25-43) that derives 'Admission Type'n from an ED/Elective source-table indicator and cleans several intake variables, plus the PROC FREQ chi-square/Fisher calls (lines 44-46, 91-92, 115-118), including the ASA-Class-4 WHERE subset. practpro.combined2 is an external libname table not present in the repo, substituted with a small mock intake table carrying the same columns the recode reads. Recode logic and PROC FREQ options reproduced unmodified."
+}

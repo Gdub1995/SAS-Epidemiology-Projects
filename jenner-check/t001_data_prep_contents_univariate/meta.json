@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep_contents_univariate",
+  "source_file": "Practicum Project.sas",
+  "source_blob_sha": "94f303fd1ca4b7059ed246196c10661f952ca744",
+  "source_commit": "9404556fadaa598b2d42e39d1ca73520cee17f08",
+  "notes": "Adapts the opening cohort-assembly step (lines 1-22): stack three source tables, drop a stray-named column, then PROC CONTENTS + PROC UNIVARIATE. practpro.dced/dcelec/aaelec are external libname tables with no definition in the repo, substituted here with small mock encounter tables of the same column shape. The LENGTH/SET/DROP/CONTENTS/UNIVARIATE chain and the author's own unquoted 'drop at Time of Procedure;' typo are reproduced unmodified."
+}

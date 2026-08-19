@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-08-19T06:45:00Z",
+  "_captured_run_id": "r_aff6745b4f2f4876a3692f3a61301dcb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.combined3ab (10 rows, 11 columns).",
+    "NOTE: Output dataset results written with 10 observations.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "Odds Ratio Estimates",
+    "PREDICTED"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

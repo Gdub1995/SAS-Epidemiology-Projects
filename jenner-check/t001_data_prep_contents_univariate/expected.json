@@ -1,0 +1,25 @@
+{
+  "_captured_at": "2026-08-19T06:25:00Z",
+  "_captured_run_id": "r_89c1ffb9b0fe4fb88a335cc541631fea",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote work.combined1 (12 rows, 6 columns).",
+    "NOTE: Wrote work.combined2 (12 rows, 6 columns).",
+    "NOTE: PROC CONTENTS completed: 12 observations, 6 variables",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable AT in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable TIME in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable OF in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable PROCEDURE in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}

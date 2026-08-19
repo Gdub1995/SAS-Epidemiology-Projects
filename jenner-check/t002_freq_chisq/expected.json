@@ -1,0 +1,24 @@
+{
+  "_captured_at": "2026-08-19T06:30:00Z",
+  "_captured_run_id": "r_fb8e822a62454c3db4ab1636182e1e79",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.combined2 (8 rows, 9 columns).",
+    "NOTE: Wrote work.combined2a (8 rows, 10 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "Table of Admission Type by Race",
+    "Table of ASA Class by Admission Type",
+    "Chi-Square"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

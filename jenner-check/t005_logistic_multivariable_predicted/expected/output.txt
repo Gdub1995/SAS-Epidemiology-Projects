@@ -1,0 +1,119 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.COMBINED3AB
+Response Variable          Admission Type  
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+               Response Profile               
+  Probability modeled is Admission Type='ED'  
+
+Ordered Value  Admission Type  Total Frequency
+-------------  --------------  ---------------
+            1  ED                            5
+            2  Elective                      5
+
+                              Class Level Information                              
+
+                                                             Design Variables
+Class                     Value                                                    
+------------------------  ---------------------------  --------  --------  --------
+Hyperlipidemia            No                                  1                    
+                          Yes                                 0                    
+Arthritis                 No                                  1                    
+                          Yes                                 0                    
+PCP at Time of Procedure  No                                  1                    
+                          Yes                                 0                    
+Sex                       F                                   1                    
+                          M                                   0                    
+Race                      Black or African American           1                    
+                          White                               0                    
+Insurance                 No                                  1                    
+                          Yes                                 0                    
+Diabetes                  No                                  1                    
+                          Yes                                 0                    
+Hypertension              No                                  1                    
+                          Yes                                 0                    
+ASA Class                 1 - Healthy                         1         0         0
+                          2 - Mild Systemic Disease           0         1         0
+                          3 - Severe Systemic Disease         0         0         1
+                          4 - Incapacitating Disease          0         0         0
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC         118.103
+-2 Log L     92.103
+SC          122.037
+
+                                              Analysis of Maximum Likelihood Estimates                                              
+
+Parameter                                                    DF            Estimate      Standard Error  Wald Chi-Square  Pr > ChiSq
+------------------------  ---------------------------  --------  ------------------  ------------------  ---------------  ----------
+Intercept                                                     1   211629601491.3080  1359167191496.8723           0.0242      0.8763
+Hyperlipidemia            No                                  1  -412869524712.4431  2019785251427.8730           0.0418      0.8380
+Arthritis                 No                                  1   -22484711203.9609         450777.0891  2488003334.8766      <.0001
+PCP at Time of Procedure  No                                  1  -206138606992.0464  1359167191495.7229           0.0230      0.8795
+Age                                                           1      115928640.9983          28284.2701    16799313.6429      <.0001
+Sex                       F                                   1   627158693446.9509  1882726701356.8601           0.1110      0.7390
+Race                      Black or African American           1   -13374142001.4338         152315.4558  7709814183.4570      <.0001
+Insurance                 No                                  1  -377589801398.2579  2019785251427.8809           0.0349      0.8517
+Diabetes                  No                                  1   -90448011801.2281                   .           0.0000      1.0000
+Hypertension              No                                  1   399150274010.8424  2019785251427.7937           0.0391      0.8433
+ASA Class                 1 - Healthy                         1  -452815105478.6855  2718334382991.3560           0.0277      0.8677
+ASA Class                 2 - Mild Systemic Disease           1   -89967824023.1832  2445576088044.7593           0.0014      0.9707
+ASA Class                 3 - Severe Systemic Disease         1  -519807272218.2836  3908596459215.1841           0.0177      0.8942
+
+                                             Odds Ratio Estimates                                              
+
+                                                                                     95% Wald Confidence Limits
+Effect                                                               Point Estimate                            
+-------------------------------------------------------------------  --------------  ------------  ------------
+Hyperlipidemia No vs Yes                                                     <0.001        <0.001             .
+Arthritis No vs Yes                                                          <0.001        <0.001        <0.001
+PCP at Time of Procedure No vs Yes                                           <0.001        <0.001             .
+Sex F vs M                                                                        .        <0.001             .
+Race Black or African American vs White                                      <0.001        <0.001        <0.001
+Insurance No vs Yes                                                          <0.001        <0.001             .
+Diabetes No vs Yes                                                           <0.001             .             .
+Hypertension No vs Yes                                                            .        <0.001             .
+ASA Class 1 - Healthy vs 4 - Incapacitating Disease                          <0.001        <0.001             .
+ASA Class 2 - Mild Systemic Disease vs 4 - Incapacitating Disease            <0.001        <0.001             .
+ASA Class 3 - Severe Systemic Disease vs 4 - Incapacitating Disease          <0.001        <0.001             .
+Age                                                                               .             .             .
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      60.0  Somers' D     0.600
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied            40.0  Tau-a         0.333
+Pairs                     25  c             0.800
+
+
+  Obs  Admission Type  PREDICTED
+-----  --------------  ---------
+    1  ED                      1
+    2  ED                      1
+    3  ED                      1
+    4  ED                      1
+    5  ED                      1
+    6  Elective                1
+    7  Elective                0
+    8  Elective                0
+    9  Elective                0
+   10  Elective                1
+

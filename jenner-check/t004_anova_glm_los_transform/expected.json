@@ -1,0 +1,25 @@
+{
+  "_captured_at": "2026-08-19T06:40:00Z",
+  "_captured_run_id": "r_edcfd6c48a3e4af78063cd29a4d567a9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.combined3a (12 rows, 3 columns).",
+    "NOTE: PROC ANOVA: 12 observations, 1 effects analyzed",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "The ANOVA Procedure",
+    "The GLM Procedure",
+    "Levene's Test for Homogeneity of Variance",
+    "Tukey's Studentized Range (HSD) Test"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

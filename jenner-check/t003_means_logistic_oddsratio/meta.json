@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_means_logistic_oddsratio",
+  "source_file": "Practicum Project.sas",
+  "source_blob_sha": "94f303fd1ca4b7059ed246196c10661f952ca744",
+  "source_commit": "9404556fadaa598b2d42e39d1ca73520cee17f08",
+  "notes": "Adapts the PROC MEANS length-of-stay summary (lines 47-50) and the reference-coded PROC LOGISTIC + SELECTION=STEPWISE + ODDSRATIO block (lines 75-82). practpro.combined2a is an external libname table not present in the repo, substituted with a small mock cohort table over the same predictors (BMI Group Name, PCP at Time of Procedure, Hyperlipidemia, Arthritis). PROC MEANS/LOGISTIC/ODDSRATIO statements reproduced unmodified; the mock data reproduces a quasi-complete-separation warning consistent with the one the author notes elsewhere in their own script."
+}

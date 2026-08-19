@@ -1,0 +1,54 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.dced
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote work.dced (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.dcelec
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote work.dcelec (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.aaelec
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote work.aaelec (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.combined1
+
+
+NOTE: Read 4 rows from work.dced.
+NOTE: Read 4 rows from work.dcelec.
+NOTE: Read 4 rows from work.aaelec.
+NOTE: Wrote work.combined1 (12 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.combined2
+
+WARNING: The variable AT in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable TIME in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable OF in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable PROCEDURE in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 12 rows from work.combined1.
+NOTE: Wrote work.combined2 (12 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=work.combined2
+
+NOTE: PROC CONTENTS completed: 12 observations, 6 variables
+NOTE: PROC UNIVARIATE
