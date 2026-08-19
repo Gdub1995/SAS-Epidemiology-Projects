@@ -1,0 +1,134 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.combined2
+Observations:  12
+Variables:     6
+
+Variables (in alphabetical order):
+
+  #  Variable                  Type    Len  Format  Label
+---  ------------------------  ----  -----  ------  -----
+  1  A                         Char     20          
+  2  Age                        Num      8          
+  3  Ethnicity                 Char     30          
+  4  LOSHours                   Num      8          
+  5  PCP                       Char     20          
+  6  PCP at Time of Procedure  Char     25          
+
+-------------------------------------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  Age
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                       57.750000    Sum Observations          693.000000
+Std Deviation              10.737572    Variance                  115.295455
+Skewness                   -0.341517    Kurtosis                   -1.099732
+Uncorrected SS          41289.000000    Corrected SS             1268.250000
+Coeff Variation            18.593198    Std Error Mean              3.099670
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      57.750000  Std Deviation   10.737572
+Median    59.500000  Variance       115.295455
+Mode              .  Range           33.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      39.000000
+1%          39.000000
+5%          39.000000
+10%         45.000000
+25% Q1      48.500000
+50% Median  59.500000
+75% Q3      67.000000
+90%         70.000000
+95%         72.000000
+99%         72.000000
+100% Max    72.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+39.000000         7  63.000000        10
+45.000000         3  66.000000         6
+47.000000        11  68.000000        12
+50.000000         9  70.000000         4
+54.000000         1  72.000000         8
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.63102    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  LOSHours
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                       27.491667    Sum Observations          329.900000
+Std Deviation              13.781243    Variance                  189.922652
+Skewness                    1.651097    Kurtosis                    1.933337
+Uncorrected SS          11158.650000    Corrected SS             2089.149167
+Coeff Variation            50.128801    Std Error Mean              3.978302
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      27.491667  Std Deviation   13.781243
+Median    21.800000  Variance       189.922652
+Mode              .  Range           44.400000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      15.700000
+1%          15.700000
+5%          15.700000
+10%         17.900000
+25% Q1      18.800000
+50% Median  21.800000
+75% Q3      31.250000
+90%         48.200000
+95%         60.100000
+99%         60.100000
+100% Max    60.100000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+15.700000         7  24.300000         8
+17.900000        11  26.000000        12
+18.400000         5  36.500000         1
+19.200000         9  48.200000         2
+20.000000         6  60.100000         4
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.910402    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+

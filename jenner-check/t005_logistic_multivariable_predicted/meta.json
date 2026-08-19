@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_logistic_multivariable_predicted",
+  "source_file": "Practicum Project.sas",
+  "source_blob_sha": "94f303fd1ca4b7059ed246196c10661f952ca744",
+  "source_commit": "9404556fadaa598b2d42e39d1ca73520cee17f08",
+  "notes": "Adapts the multivariable confounder-adjustment model (lines 245-251): PROC LOGISTIC with CLASS ... / param=ref ref=first missing over nine categorical confounders and OUTPUT OUT=results P=predicted, followed by a PROC PRINT of the resulting dataset. practpro.combined3ab is an external libname table not present in the repo, substituted with a small mock cohort table over the same predictor set. CLASS/MODEL/OUTPUT statements and options reproduced unmodified."
+}

@@ -1,0 +1,105 @@
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : LOS Hours
+
+                                    N
+        Admission Type            Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------------
+        ED                          5              5     51.5600000     14.5562014     36.2000000     72.0000000
+        Elective                    5              5     20.1000000      3.3128538     15.7000000     24.3000000
+        --------------------------------------------------------------------------------------------------------
+
+                                                Analysis Variable : Age
+
+                                    N
+        Admission Type            Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------------
+        ED                          5              5     59.6000000     10.3101891     45.0000000     70.0000000
+        Elective                    5              5     59.6000000     12.5817328     39.0000000     72.0000000
+        --------------------------------------------------------------------------------------------------------
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.COMBINED2A 
+Response Variable          Admission Type  
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+               Response Profile               
+  Probability modeled is Admission Type='ED'  
+
+Ordered Value  Admission Type  Total Frequency
+-------------  --------------  ---------------
+            1  ED                            5
+            2  Elective                      5
+
+                       Class Level Information                       
+
+                                               Design Variables
+Class                     Value                                      
+------------------------  -------------  --------  --------  --------
+BMI Group Name            Normal Weight         0         0         0
+                          Obesity               1         0         0
+                          Overweight            0         1         0
+                          Underweight           0         0         1
+PCP at Time of Procedure  No                    0                    
+                          Yes                   1                    
+Hyperlipidemia            No                    0                    
+                          Yes                   1                    
+Arthritis                 No                    0                    
+                          Yes                   1                    
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC           5.740
+-2 Log L      1.740
+SC            6.345
+
+                             Analysis of Maximum Likelihood Estimates                              
+
+Parameter                                 DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                                  1    2.3979          1.6181           2.1961      0.1384
+PCP at Time of Procedure  Yes              1   -4.7958          2.2883           4.3923      0.0361
+
+                             Odds Ratio Estimates                             
+
+                                                    95% Wald Confidence Limits
+Effect                              Point Estimate                            
+----------------------------------  --------------  ------------  ------------
+PCP at Time of Procedure Yes vs No           0.008        <0.001         0.733
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.556
+Pairs                     25  c             1.000
+
+             Summary of Stepwise Selection              
+
+    Step  Effect    Variable                  Pr > ChiSq
+--------  --------  ------------------------  ----------
+       1  Entered   PCP at Time of Procedure      1.0000
+
+   Variables Selected   
+
+Variable                
+------------------------
+PCP at Time of Procedure
+

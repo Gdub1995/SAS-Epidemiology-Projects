@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_anova_glm_los_transform",
+  "source_file": "Practicum Project.sas",
+  "source_blob_sha": "94f303fd1ca4b7059ed246196c10661f952ca744",
+  "source_commit": "9404556fadaa598b2d42e39d1ca73520cee17f08",
+  "notes": "Adapts the log-transform + ANOVA workflow (lines 183-219): log('LOS Hours'n) to address non-normality found earlier by PROC UNIVARIATE, PROC GLM's Levene homogeneity-of-variance test, and PROC ANOVA with Tukey's HSD comparing logLOSHours between admission types. practpro.combined2a is an external libname table not present in the repo, substituted with a small mock table carrying 'Admission Type'n and 'LOS Hours'n. All PROC ANOVA/GLM statements and options reproduced unmodified."
+}
